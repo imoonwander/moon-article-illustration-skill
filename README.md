@@ -8,11 +8,11 @@ Turn an article into a small, coherent, evidence-safe illustration set. This Ski
 
 ## Why this exists
 
-Image models can make a beautiful picture without understanding why an article needs it. This Skill adds the missing editorial workflow:
+Image models produce pictures. This Skill adds the editorial reasoning that connects each picture to the article:
 
-- choose what is worth illustrating instead of decorating every section;
+- choose the sections where an image improves understanding;
 - keep one cognitive action per image;
-- make a recurring character perform that action instead of acting as a logo;
+- make a recurring character perform that action as part of the explanation;
 - keep real screenshots, commands, data, and results separate from explanatory illustrations;
 - record source, status, prompt, use, and QA for every approved asset.
 
@@ -32,7 +32,7 @@ The Skill turns that claim into three visual beats:
 | Method | Capture, compress, retrieve | Three distinct workstations | Approved |
 | Transfer | Memory is used on a new problem | A recalled tile completes a bridge | Approved |
 
-### 1. Collection is not knowledge
+### 1. Collection becomes a knowledge map
 
 ![Moon sorts scattered notes into a connected knowledge map](examples/knowledge-loop/output/01-cover.png)
 
@@ -69,7 +69,7 @@ Restart the agent after installation so it can discover the Skill.
 Ask for planning only:
 
 ```text
-Use $moon-article-illustration-skill to read this article and produce a 3-image shot list. Do not generate images yet.
+Use $moon-article-illustration-skill to read this article and produce a 3-image shot list. Return planning output only; image generation mode is off.
 ```
 
 Generate a set:
@@ -112,11 +112,11 @@ assets/<article-slug>-illustrations/
 
 ## Evidence boundary
 
-This Skill does not allow a generated image to masquerade as proof.
+This Skill assigns every asset an explicit evidence type and presentation standard.
 
 - Real UI, commands, metrics, and outputs must come from real screenshots or real artifacts.
-- An explanatory illustration must not look like a terminal, product screen, or captured result.
-- Plans, candidates, and future capabilities must not be presented as completed work.
+- Explanatory illustrations use an editorial visual language clearly distinct from terminals, product screens, and captured results.
+- Plans, candidates, and future capabilities retain their actual status in captions and manifests.
 - Public screenshots must be checked for private paths, accounts, secrets, and notifications.
 
 ## Repository structure
@@ -134,11 +134,11 @@ This Skill does not allow a generated image to masquerade as proof.
 
 The article-first method was informed by Ian's open-source [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations), licensed under MIT. This repository independently implements the workflow with a different character system, visual language, evidence boundary, asset provenance, content lock, and multi-platform QA.
 
-It does not use Xiaohei's character, sample images, composition, color system, or line style as generation references. See [Origins and originality](references/origins-and-originality.md).
+Generation references come from the Moon identity pack and article-specific metaphors. Xiaohei's character, samples, compositions, colors, and line style remain attribution sources only. See [Origins and originality](references/origins-and-originality.md).
 
 ## Project hypothesis
 
-The working hypothesis is that creators need a reviewable illustration workflow more than a longer one-shot image prompt. The first validation target is simple: three independent users should be able to turn a real article into a traceable image plan without needing the author of this repository to explain the process.
+The working hypothesis is that a reviewable illustration workflow gives creators consistent, traceable results. The first validation target is simple: three independent users can turn a real article into a traceable image plan using only the repository instructions.
 
 ## License
 
