@@ -1,0 +1,4 @@
+interface:
+  display_name: "Moon Article Illustration"
+  short_description: "Plan and generate evidence-safe article illustrations"
+  default_prompt: "Use $moon-article-illustration-skill to turn this article into a concise shot list and generate a consistent, evidence-safe illustration set."
